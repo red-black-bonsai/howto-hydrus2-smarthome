@@ -53,6 +53,8 @@ wifi:
     ssid: ${friendly_name}
     password: !secret ap_password
 
+captive_portal:
+
 external_components:
   - source: github://SzczepanLeon/esphome-components@main
     components: [wmbus_radio, wmbus_common, wmbus_meter]
@@ -115,6 +117,7 @@ sensor:
     name: "Water Temperature"
     unit_of_measurement: "°C"
     device_class: temperature
+    state_class: measurement
     accuracy_decimals: 1
 
   # Battery life
@@ -124,6 +127,7 @@ sensor:
     name: "Remaining Battery Life"
     unit_of_measurement: "y"
     device_class: duration
+    state_class: measurement
     accuracy_decimals: 6
 
   # meter to ESP RSSI
