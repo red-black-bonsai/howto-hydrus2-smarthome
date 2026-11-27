@@ -27,6 +27,8 @@ esp32:
   variant: esp32c6
   framework:
     type: esp-idf
+    advanced:
+      flash_chip: generic
 
 logger:
   level: INFO
@@ -42,9 +44,10 @@ api:
 
 ota:
   - platform: esphome
-    password: !secret ota_password
+    encryption:
 
 web_server:
+  ota: false
 
 wifi:
   ssid: !secret wifi_ssid
