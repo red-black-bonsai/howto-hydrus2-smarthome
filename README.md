@@ -249,6 +249,6 @@ regularly. In case that fails, here are the versions that worked for me:
 
 | Name                            | Version                                                 |
 |---------------------------------|---------------------------------------------------------|
-| esphome                         | 2026.5.1                                                |
-| SzczepanLeon esphome-components | 5.1.6 / main / 5f4649b2114753d0022a291137a1e0b0ece70933 |
+| esphome                         | 2026.5.1, 2026.11.1                                     |
+| SzczepanLeon esphome-components | 5.1.6 / main / 5f4649b2114753d0022a291137a1e0b0ece70933, 76dda80cddf8be0e12d46308772e10b25e78a683 |
 | Python                          | 3.14.4                                                  |
